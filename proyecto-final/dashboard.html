@@ -1,0 +1,192 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | DataWise Consulting</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #100d1c;
+            color: #ffffff;
+            font-family: 'IBM Plex Sans', sans-serif;
+        }
+
+        header {
+            background: #ffffff;
+            color: #24143e;
+            padding: 24px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        header img {
+            width: 190px;
+            max-width: 40%;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 5px 0;
+            color: #7545bf;
+        }
+
+        main {
+            max-width: 1440px;
+            margin: auto;
+            padding: 32px 5%;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7545bf;
+            color: white;
+            text-decoration: none;
+            padding: 12px 22px;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #925ed9;
+        }
+
+        .intro {
+            margin: 30px 0;
+        }
+
+        .intro h2 {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .intro p {
+            color: #c4b9d7;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .grafico {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            min-width: 0;
+        }
+
+        .grafico-principal {
+            grid-column: 1 / -1;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            height: 480px;
+            border: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #b5a8c9;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header img {
+                max-width: 190px;
+            }
+
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+
+            .intro h2 {
+                font-size: 25px;
+            }
+
+            iframe {
+                height: 450px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Dashboard interactivo</h1>
+            <p>Data Analytics con Python | Talento Tech 2026</p>
+        </div>
+
+        <img src="logo-datawise.png" alt="DataWise Consulting">
+    </header>
+
+    <main>
+
+        <a class="btn" href="index.html">
+            Volver a la presentación
+        </a>
+
+        <section class="intro">
+            <h2>SynthData | Análisis comercial</h2>
+            <p>Visualizaciones interactivas del Proyecto Final Integrador.</p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="grafico grafico-principal">
+                <iframe
+                    src="graficos/evolucion_mensual.html"
+                    title="Evolución mensual de ingresos">
+                </iframe>
+            </div>
+
+            <div class="grafico">
+                <iframe
+                    src="graficos/ingresos_categorias.html"
+                    title="Ingresos por categoría">
+                </iframe>
+            </div>
+
+            <div class="grafico">
+                <iframe
+                    src="graficos/top10_productos.html"
+                    title="Top 10 productos">
+                </iframe>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Daniel Arturo Herrera | DataWise Consulting | 2026
+    </footer>
+
+</body>
+</html>
