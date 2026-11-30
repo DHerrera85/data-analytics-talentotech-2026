@@ -61,3 +61,7 @@ Proyecto desarrollado como Proyecto Integrador del curso de Data Analytics - Tal
 
 - [Perfil de GitHub](https://github.com/DHerrera85)
 - [Repositorio en GitHub](https://github.com/DHerrera85/data-analytics-talentotech-2026)
+
+## Presentación del Proyecto Final Integrador
+
+[DataWise Consulting - SynthData](https://dherrera85.github.io/data-analytics-talentotech-2026/proyecto-final/)
