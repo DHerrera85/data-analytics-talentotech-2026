@@ -1,67 +1,43 @@
-# Proyecto Integrador de Data Analytics - Talento Tech
+﻿<div align="center">
 
-Este es mi Proyecto Integrador del curso de Data Analytics del programa Talento Tech 2026. El trabajo desarrolla un proceso de análisis de datos utilizando Python, Pandas y Google Colab.
+<img src="proyecto-final/logo-datawise.png" width="280" alt="DataWise Consulting">
 
-## Descripción del Proyecto
+# Data Analytics con Python
 
-El proyecto analiza conjuntos de datos de ventas, clientes y campañas de marketing.
+**Talento Tech 2026 | Portfolio profesional**
 
-A lo largo del notebook se realiza la carga, exploración, limpieza, transformación, agregación e integración de los datos, aplicando los contenidos desarrollados durante el curso.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?logo=googlecolab&logoColor=white)
 
-## Etapas del Análisis
+[**VER PRESENTACIÓN DEL PROYECTO FINAL**](https://dherrera85.github.io/data-analytics-talentotech-2026/proyecto-final/)
 
-### 1. Recopilación y Preparación de Datos
+</div>
 
-- Carga de archivos CSV como DataFrames
-- Cálculo de ventas mensuales
-- Uso de listas y diccionarios para estructurar datos
-- Análisis exploratorio inicial
-- Identificación de valores nulos y registros duplicados
+## Proyecto Integrador — SynthData
 
-### 2. Preprocesamiento y Limpieza de Datos
+Análisis de ventas y campañas de marketing mediante técnicas de exploración, limpieza, integración, análisis estadístico y visualización interactiva de datos.
 
-- Eliminación de registros duplicados
-- Limpieza de caracteres no deseados
-- Conversión de columnas a tipos numéricos
-- Tratamiento de valores faltantes
+## Contenidos
 
-### 3. Transformación de Datos
+| Sección | Descripción |
+|---|---|
+| [Clases](clases/) | Actividades prácticas de las clases 9 a 15 |
+| [Notebooks](notebooks/) | Primera entrega y Proyecto Final Integrador |
+| [Recursos](recursos/) | Datasets de ventas, clientes y marketing |
+| [Presentación](proyecto-final/presentacion.pdf) | Informe ejecutivo |
 
-Se calcula el ingreso total de cada venta y se identifican las ventas de alto rendimiento utilizando como criterio aquellas cuyo ingreso supera el promedio general.
+## Tecnologías
 
-### 4. Agregación de Datos
+Python · Pandas · NumPy · Matplotlib · Seaborn · Plotly · Dash · Google Colab
 
-Las ventas se agrupan por categoría de producto para analizar los ingresos generados por cada categoría.
-
-### 5. Integración de Datos
-
-Se combinan los conjuntos de ventas y marketing mediante la columna `producto`, permitiendo relacionar las ventas con las campañas asociadas.
-
-## Tecnologías Utilizadas
-
-- Python
-- Pandas
-- Google Colab
-- Jupyter Notebook
-
-## Archivos del Proyecto
-
-- `Herrera_Daniel_Comisión_26219_ADD_TPI_Data_Analytics.ipynb`: notebook principal del proyecto
-- `ventas.csv`: conjunto de datos de ventas
-- `clientes.csv`: conjunto de datos de clientes
-- `marketing.csv`: conjunto de datos de campañas de marketing
+Los notebooks pueden requerir adaptar las rutas de los datasets para su ejecución.
 
 ## Autor
 
-**Daniel Herrera**
+**Daniel Arturo Herrera**
 
-Proyecto desarrollado como Proyecto Integrador del curso de Data Analytics - Talento Tech 2026.
+Desarrollo Web · UX/UI · Data Analytics
 
-## Enlaces
-
-- [Perfil de GitHub](https://github.com/DHerrera85)
-- [Repositorio en GitHub](https://github.com/DHerrera85/data-analytics-talentotech-2026)
-
-## Presentación del Proyecto Final Integrador
-
-[DataWise Consulting - SynthData](https://dherrera85.github.io/data-analytics-talentotech-2026/proyecto-final/)
+[GitHub](https://github.com/DHerrera85)
